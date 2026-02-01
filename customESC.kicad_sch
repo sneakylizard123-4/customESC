@@ -9902,7 +9902,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Motor1.kicad_sch"
+		(property "Sheetfile" "ESC_Motor1.kicad_sch"
 			(at 20.32 19.6346 0)
 			(effects
 				(font
@@ -9935,7 +9935,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "4866549f-e5d6-4c48-bd5a-a5b37825d357")
-		(property "Sheetname" "ESC_Motor2"
+		(property "Sheetname" "Motor2"
 			(at 20.32 23.4184 0)
 			(effects
 				(font
@@ -9982,7 +9982,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "760b60e1-0e5c-4806-bbd3-d00cdd6ebf66")
-		(property "Sheetname" "ESC_Motor4"
+		(property "Sheetname" "Motor4"
 			(at 20.32 41.1984 0)
 			(effects
 				(font
@@ -10029,7 +10029,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "97f73806-70bd-4ab1-be98-b43082b35ec3")
-		(property "Sheetname" "ESC_Motor3"
+		(property "Sheetname" "Motor3"
 			(at 20.32 32.3084 0)
 			(effects
 				(font
@@ -10045,6 +10045,15 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 20.32 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(instances

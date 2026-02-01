@@ -616,11 +616,11 @@
     ],
     [
       "4866549f-e5d6-4c48-bd5a-a5b37825d357",
-      "ESC_Motor2"
+      "Motor2"
     ],
     [
       "97f73806-70bd-4ab1-be98-b43082b35ec3",
-      "ESC_Motor3"
+      "Motor3"
     ],
     [
       "253f9b97-1644-45d3-9ca4-ffca7cbc4fc0",
@@ -628,7 +628,7 @@
     ],
     [
       "760b60e1-0e5c-4806-bbd3-d00cdd6ebf66",
-      "ESC_Motor4"
+      "Motor4"
     ]
   ],
   "text_variables": {}
